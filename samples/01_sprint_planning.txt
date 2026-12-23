@@ -1,0 +1,5 @@
+Xolani needs to fix the vehicle pagination issue by 2027-01-10.
+
+Thabo will review the database queries by 2027-01-12.
+
+Testing must be completed before deployment.

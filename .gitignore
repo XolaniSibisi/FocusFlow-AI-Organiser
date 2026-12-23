@@ -1,0 +1,15 @@
+# Secrets
+.env
+.env.*
+
+# Local database
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor and system files
+.vscode/
+.DS_Store

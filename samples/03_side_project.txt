@@ -1,0 +1,5 @@
+Side project catch-up
+The farming marketplace needs a cleaner invoice workflow.
+Action: Update the Django invoice template; owner: Xolani; due 2027-01-15.
+Action: Test inventory deductions; owner: Amina; due 2027-01-16. High priority.
+Potential idea: add CSV export later. No owner or deadline agreed for this idea.
